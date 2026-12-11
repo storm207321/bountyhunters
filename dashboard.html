@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOUNTY HUNTER — 10-Topic Encyclopedia Dashboard</title>
+  <link rel="stylesheet" href="/css/tactical.css" />
+</head>
+<body>
+  <header class="tactical-header">
+    <a href="/home.html" class="brand-link">
+      <div class="emblem-mount" data-size="42"></div>
+      <div>
+        <span class="brand-title">BOUNTY HUNTER</span>
+        <span class="brand-sub">10-VOLUME TECHNICAL ENCYCLOPEDIA</span>
+      </div>
+    </a>
+    <div id="google-auth-slot">
+      <a href="/auth/google" class="oauth-btn">Sign in with Google</a>
+    </div>
+  </header>
+
+  <main class="tactical-main">
+    <section class="section-banner">
+      <span class="bh-chapter-kicker">10 MODULES · 10 PAGES EACH · ANIMATED DIAGRAMS</span>
+      <h1 style="margin:8px 0 8px 0;font-size:1.8rem;">Technical &amp; Engineering Reference Library</h1>
+      <p style="margin:0;color:#94a3b8;line-height:1.6;">Click any topic card below to open its full 10-page technical book right on this dashboard or in full-screen reader mode.</p>
+    </section>
+
+    <div id="track-filters" class="track-filters">
+      <button type="button" class="filter-pill active" data-track="ALL">ALL (10)</button>
+      <button type="button" class="filter-pill" data-track="HARDWARE">HARDWARE</button>
+      <button type="button" class="filter-pill" data-track="SOFTWARE">SOFTWARE</button>
+      <button type="button" class="filter-pill" data-track="CYBERSECURITY">CYBERSECURITY</button>
+      <button type="button" class="filter-pill" data-track="QUANTUM">QUANTUM</button>
+      <button type="button" class="filter-pill" data-track="CREATOR">CREATOR</button>
+    </div>
+
+    <section id="modules-grid" class="modules-grid"></section>
+
+    <section id="dashboard-reader-panel" style="margin-top:28px;"></section>
+  </main>
+
+  <nav class="tactical-dock" aria-label="Primary Navigation">
+    <a href="/home.html" class="dock-item">Home</a>
+    <a href="/dashboard.html" class="dock-item active">Dashboard</a>
+    <a href="/bounty.html" class="dock-item">Bounty</a>
+  </nav>
+
+  <script src="/js/core.js"></script>
+  <script src="/js/topics-content.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

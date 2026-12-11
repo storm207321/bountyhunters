@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOUNTY HUNTER — Tactical Clearance Gate</title>
+  <link rel="stylesheet" href="/css/tactical.css" />
+</head>
+<body>
+  <div id="boot-loader" class="boot-loader-screen">
+    <div class="emblem-mount" data-size="96"></div>
+    <div style="font-weight:800;letter-spacing:0.18em;font-size:1.1rem;">BOUNTY HUNTER</div>
+    <div class="boot-bar-track"><div id="boot-bar-fill" class="boot-bar-fill"></div></div>
+    <div id="boot-percent" class="boot-percent">0%</div>
+  </div>
+
+  <div id="site-pin-overlay" class="pin-overlay" aria-hidden="true">
+    <div class="pin-modal">
+      <div class="emblem-mount" data-size="68" style="margin:0 auto;"></div>
+      <h2 id="site-pin-title">SITE SECURITY GATE</h2>
+      <p id="site-pin-desc">Enter your permanently locked 5-digit PIN.</p>
+      <div id="site-pin-inputs" class="pin-inputs">
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 1" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 2" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 3" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 4" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 5" />
+      </div>
+      <div id="site-pin-feedback" class="pin-feedback"></div>
+    </div>
+  </div>
+
+  <script src="/js/core.js"></script>
+  <script src="/js/boot.js"></script>
+</body>
+</html>

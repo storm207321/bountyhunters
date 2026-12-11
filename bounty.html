@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOUNTY HUNTER — Classified Bug Bounty Vault</title>
+  <link rel="stylesheet" href="/css/tactical.css" />
+</head>
+<body>
+  <header class="tactical-header">
+    <a href="/home.html" class="brand-link">
+      <div class="emblem-mount" data-size="42"></div>
+      <div>
+        <span class="brand-title">BOUNTY HUNTER</span>
+        <span class="brand-sub">CLASSIFIED BUG BOUNTY VAULT</span>
+      </div>
+    </a>
+    <div id="google-auth-slot">
+      <a href="/auth/google" class="oauth-btn">Sign in with Google</a>
+    </div>
+  </header>
+
+  <div id="bounty-pin-overlay" class="pin-overlay" aria-hidden="true">
+    <div class="pin-modal">
+      <div class="emblem-mount" data-size="68" style="margin:0 auto;"></div>
+      <h2 id="bounty-pin-title">BOUNTY VAULT GATE</h2>
+      <p id="bounty-pin-desc">Enter your permanently locked 5-digit Bounty PIN.</p>
+      <div id="bounty-pin-inputs" class="pin-inputs">
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 1" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 2" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 3" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 4" />
+        <input type="password" inputmode="numeric" maxlength="1" class="pin-digit" aria-label="Digit 5" />
+      </div>
+      <div id="bounty-pin-feedback" class="pin-feedback"></div>
+      <a href="/dashboard.html" style="display:inline-block;margin-top:14px;color:#94a3b8;font-size:0.82rem;text-decoration:none;">← Return to Dashboard</a>
+    </div>
+  </div>
+
+  <main id="bounty-vault-content" class="tactical-main" style="display:none;"></main>
+
+  <nav class="tactical-dock" aria-label="Primary Navigation">
+    <a href="/home.html" class="dock-item">Home</a>
+    <a href="/dashboard.html" class="dock-item">Dashboard</a>
+    <a href="/bounty.html" class="dock-item active">Bounty</a>
+  </nav>
+
+  <script src="/js/core.js"></script>
+  <script src="/js/topics-content.js"></script>
+  <script src="/js/bounty.js"></script>
+</body>
+</html>
